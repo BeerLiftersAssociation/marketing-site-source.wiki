@@ -59,7 +59,8 @@ See <repo-root>/_template/2018-11-22-new-author-test-template.md for a comprehen
 
 #### When ready to publish
 * See <repo-root>/deploy.sh.  It has steps and can be run as is.
-* Windows is not formally supported by Jekyll
+* Slack integration will announce when a push happens to github pages repo, and when it "deploys".  Refresh a couple times in your web browser after that to clear cache, and you should see your post at the top.  https://beerliftersassociation.github.io/  
+  * Note we can only deploy 10x/hour (github pages api limit)
 
 ## Notes
 [Jekyll Docs, Posts](https://jekyllrb.com/docs/posts/)

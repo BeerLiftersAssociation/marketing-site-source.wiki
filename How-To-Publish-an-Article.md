@@ -5,9 +5,11 @@
 * Low - Medium, Outside of writing content about 15m to do first time.
 ### Requirements: 
 * Basic working knowledge of git, markdown
+* Git env setup with key (see Access below).  You be able to push commits.
 ### Recommendations
 * Light understanding of static web pages, "Github Pages", web development
 ### Access/Tools needed
+* _Tool_ [Jekyll installed](https://jekyllrb.com/docs/installation/)
 * _Tool_ Local git client, local text editor.  Advanced combinations of these like [Atom](https://atom.io/) or Pycharm would work fine.  Typically most mature IDEs have local plugin support for a markdown renderer.
 * _Access_ Commit rights to [Build Output](https://github.com/BeerLiftersAssociation/beerliftersassociation.github.io) and [Source](https://github.com/BeerLiftersAssociation/marketing-site-source).
 
@@ -49,6 +51,15 @@ The file is broken into two sections, "front-matter" and content body
 * Tags: Set the tags you'd like
   * Matching value has to exist in <repo-root>/_data/tags.yml.  You can add if you think it is good and will have reuse.
   * Separate values by , character.  Important: much site logic uses the **first** tag for stuff, so consider that the key tag and any additional as nice-to-have metadata for filtering.
+* Author: Your name here.  Has to match an existing value in <repo-root>/_data/authors.yml, "username" value.
+
+##### Edit content body
+Using markdown here, write your content.
+See <repo-root>/_template/2018-11-22-new-author-test-template.md for a comprehensive styling guide provided by the Ghost team.
+
+#### When ready to publish
+* See <repo-root>/deploy.sh.  It has steps and can be run as is.
+* Windows is not formally supported by Jekyll
 
 ## Notes
 [Jekyll Docs, Posts](https://jekyllrb.com/docs/posts/)

@@ -16,4 +16,10 @@
 3. Use build script for streamlined check-ins and publish
 
 ### Step-by-step
-1. 
+1. Move to working directory
+2. Clone repos
+`git clone git@github.com:BeerLiftersAssociation/marketing-site-source.git`
+'git clone https://github.com/BeerLiftersAssociation/beerliftersassociation.github.io'
+2. Prepare article template
+'cd marketing-site-source'
+

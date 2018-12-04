@@ -25,7 +25,15 @@ git clone git@github.com:BeerLiftersAssociation/beerliftersassociation.github.io
 ````
 
 3. Prepare article template
-  - `cd marketing-site-source`
+````
+cd marketing-site-source
+cp _template/
+cp .\_template\1970-01-01-article-template.md _posts/
+cd _posts/
+# Here we are writing an article titled "Project One Product Design" on 2018-12-04
+# Use your own applicable values
+mv .\1970-01-01-article-template.md .\2018-12-04-Project One Product Design.md
+````
 
 4. blah
 

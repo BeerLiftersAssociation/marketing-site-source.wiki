@@ -44,8 +44,11 @@ The file is broken into two sections, "front-matter" and content body
   * You can use the default test-bars.png until a better image is found
   * I typically like [unsplash](https://unsplash.com/).  Please embed the credit badge at the bottom of the page, it is a copy-able code block at the bottom of the unsplash page ("Copy" button) when you use the green download button.
     * Photo-processing.  I usually open the high-res photo in gimp and resize the image to 1024xblah (wide ratio is better on our site).  I can help with this if you don't want to mess around.
-* Title: Set a title, should match file name portion
-* 
+* Title: Set the title you used in the file name, ie Project One Product Design.  No hyphens needed here for spaces
+* Date: Set the date you used in the file name, ie 2018-12-04 07:00:01
+* Tags: Set the tags you'd like
+  * Matching value has to exist in <repo-root>/_data/tags.yml.  You can add if you think it is good and will have reuse.
+  * Separate values by , character.  Important: much site logic uses the **first** tag for stuff, so consider that the key tag and any additional as nice-to-have metadata for filtering.
 
 ## Notes
 [Jekyll Docs, Posts](https://jekyllrb.com/docs/posts/)

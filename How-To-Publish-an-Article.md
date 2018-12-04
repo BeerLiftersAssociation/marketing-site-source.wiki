@@ -1,6 +1,8 @@
 ## Preface
 ### Purpose
 * How to publish your first article
+### Difficulty Level
+* Low - Medium, Outside of writing content about 15m to do first time.
 ### Requirements: 
 * Basic working knowledge of git, markdown
 ### Recommendations
@@ -40,9 +42,10 @@ The file is broken into two sections, "front-matter" and content body
 ##### Edit the front matter
 * Cover: this is a photo currently stored in repo-root>assets>images>posts/.  Eventually we'll host out of S3.
   * You can use the default test-bars.png until a better image is found
-  * I typically like [unsplash](https://unsplash.com/).  Please embed the credit badge at the bottom of the page, it is a copy-able code block at the bottom of the unsplash page.
+  * I typically like [unsplash](https://unsplash.com/).  Please embed the credit badge at the bottom of the page, it is a copy-able code block at the bottom of the unsplash page ("Copy" button) when you use the green download button.
     * Photo-processing.  I usually open the high-res photo in gimp and resize the image to 1024xblah (wide ratio is better on our site).  I can help with this if you don't want to mess around.
-
+* Title: Set a title, should match file name portion
+* 
 
 ## Notes
 [Jekyll Docs, Posts](https://jekyllrb.com/docs/posts/)

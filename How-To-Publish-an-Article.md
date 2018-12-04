@@ -6,7 +6,7 @@
 ### Recommendations
 * Light understanding of static web pages, "Github Pages", web development
 ### Access/Tools needed
-* _Tool_ Local git client, local text editor.  Advanced combinations of these like [Atom](https://atom.io/) or Pycharm would work fine.
+* _Tool_ Local git client, local text editor.  Advanced combinations of these like [Atom](https://atom.io/) or Pycharm would work fine.  Typically most mature IDEs have local plugin support for a markdown renderer.
 * _Access_ Commit rights to [Build Output](https://github.com/BeerLiftersAssociation/beerliftersassociation.github.io) and [Source](https://github.com/BeerLiftersAssociation/marketing-site-source).
 
 ## Process
@@ -16,15 +16,15 @@
 3. Use build script for streamlined check-ins and publish
 
 ### Step-by-step
-1. Move to working directory
+#### Move to working directory
 
-2. Clone repos
+#### Clone repos
 ````  
 git clone git@github.com:BeerLiftersAssociation/marketing-site-source.git
 git clone git@github.com:BeerLiftersAssociation/beerliftersassociation.github.io.git
 ````
 
-3. Prepare article template
+#### Prepare article template
 ````
 cd marketing-site-source
 cp _template/
@@ -35,5 +35,7 @@ cd _posts/
 mv .\1970-01-01-article-template.md .\2018-12-04-Project-One-Product-Design.md
 ````
 
-4. blah
+#### Open this new file in your editor
+
+
 

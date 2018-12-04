@@ -36,6 +36,13 @@ mv .\1970-01-01-article-template.md .\2018-12-04-Project-One-Product-Design.md
 ````
 
 #### Open this new file in your editor
+The file is broken into two sections, "front-matter" and content body
+##### Edit the front matter
+* Cover: this is a photo currently stored in repo-root>assets>images>posts/.  Eventually we'll host out of S3.
+  * You can use the default test-bars.png until a better image is found
+  * I typically like [unsplash](https://unsplash.com/).  Please embed the credit badge at the bottom of the page, it is a copy-able code block at the bottom of the unsplash page.
+    * Photo-processing.  I usually open the high-res photo in gimp and resize the image to 1024xblah (wide ratio is better on our site).  I can help with this if you don't want to mess around.
 
 
-
+## Notes
+[Jekyll Docs, Posts](https://jekyllrb.com/docs/posts/)

@@ -19,8 +19,10 @@
 1. Move to working directory
 
 2. Clone repos
-  - `git clone git@github.com:BeerLiftersAssociation/marketing-site-source.git`
-  - `git clone git@github.com:BeerLiftersAssociation/beerliftersassociation.github.io.git`
+````  
+git clone git@github.com:BeerLiftersAssociation/marketing-site-source.git
+git clone git@github.com:BeerLiftersAssociation/beerliftersassociation.github.io.git
+````
 
 3. Prepare article template
   - `cd marketing-site-source`
